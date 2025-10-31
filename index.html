@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mágica Historia</title>
+  <meta name="description" content="Mágica Historia — un rincón para guardar, leer y compartir relatos que tocan el alma." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MH</div>
+        <div>
+          <h1>Mágica Historia <span class="sparkle">✨</span></h1>
+          <p class="lead">Guarda tus relatos. Comparte emoción. Encuentra musas.</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn" id="themeToggle">Alternar tema</button>
+        <button class="btn primary" id="downloadAll">Descargar</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <div class="meta">
+          <div class="tag">Relato favorito</div>
+          <div style="flex:1"></div>
+          <div style="font-size:13px;color:var(--muted)">Última edición: <span id="lastEdit">—</span></div>
+        </div>
+
+        <article class="story" id="storyView">
+          <div class="excerpt" id="storyExcerpt">Bienvenido a Mágica Historia — un lugar pequeño donde cada palabra es una puerta. Usa el panel de la derecha para escribir, luego guarda o descarga tu relato. Aquí aparecerá tu texto con luz poética.</div>
+        </article>
+
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn" id="newBtn">Nuevo</button>
+          <button class="btn" id="editBtn">Editar en panel</button>
+          <button class="btn" id="publishBtn">Publicar (simulado)</button>
+        </div>
+
+      </section>
+
+      <aside class="panel tools">
+        <h3>Escribe tu historia</h3>
+        <input id="storyTitle" class="input" placeholder="Título..." />
+        <select id="genre" class="input" style="margin-top:8px">
+          <option value="poesia">Poesía</option>
+          <option value="cuento">Cuento</option>
+          <option value="fantasia">Fantasía</option>
+          <option value="memoir">Memorias</option>
+        </select>
+        <textarea id="storyInput" placeholder="Escribe aquí...">Aquí comienza tu historia. Escribe sin miedo; siembra luz, siembra sombra, pero escribe.</textarea>
+
+        <div class="actions">
+          <button class="btn primary" id="saveBtn">Guardar</button>
+          <button class="btn" id="downloadBtn">Descargar .txt</button>
+          <button class="btn" id="clearBtn">Limpiar</button>
+        </div>
+
+        <hr style="margin:12px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)" />
+        <h3>Inspiración rápida</h3>
+        <p style="color:var(--muted);font-size:14px">"En el rincón donde los susurros olvidan la noche, una palabra canjea su soledad por un latido."</p>
+
+        
+      </aside>
+    </main>
+
+    <footer>
+      <div>Hecho con tinta y código — Mágica Historia © <span id="year"></span></div>
+    </footer>
+  </div>
+
+</body>
+</html>
